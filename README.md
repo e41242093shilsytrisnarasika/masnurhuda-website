@@ -26,5 +26,19 @@ Please use `.env.example` to configure the project locally.
 composer install
 cp .env.example .env
 php artisan key:generate
+
+Project Purpose
+
+This project was created as a learning and open-source project to help beginner developers understand how a practical Laravel website can be structured, documented, secured, and deployed.
+
+License
+
+MIT License
+
+
+Commit message:
+
+```text
+Improve README documentation
 php artisan migrate
 php artisan serve
