@@ -1,0 +1,7 @@
+[21-May-2026 10:01:39 UTC] PHP Parse error:  syntax error, unexpected variable "$c" in Command line code on line 4
+[21-May-2026 10:03:54 UTC] PHP Parse error:  syntax error, unexpected token ";" in Command line code on line 8
+[21-May-2026 10:35:41 UTC] PHP Warning:  require(/tmp/../domains/masnurhudanganjuk.pbltifnganjuk.com/laravel/vendor/autoload.php): Failed to open stream: No such file or directory in /tmp/test_notif.php on line 2
+[21-May-2026 10:35:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/tmp/../domains/masnurhudanganjuk.pbltifnganjuk.com/laravel/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /tmp/test_notif.php:2
+Stack trace:
+#0 {main}
+  thrown in /tmp/test_notif.php on line 2
